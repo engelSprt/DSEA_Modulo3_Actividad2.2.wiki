@@ -2,6 +2,10 @@
 Considerando dos imágenes en formato "bmp", una mayor a 700 px y otra mayor a 2000 px, aplicarles el efecto de desenfoque. Estas tareas, deben ser paralelizadas y de esta manera comparar el tiempo de ejecución de dichas tarea sin paralelización. Como resultado, se deben generar dos archivos gift con los archivos generados, tomando en cuanta al menos 20 imágenes para cada .
 
 # Desarrollo
+Para llevar a cabo esta actividad consideramos 2 imágenes, una de tamaños ** px y otra de tamaño ## px. Una vez elegidas las imágenes se procede a realizar el código en c que nos permita cumplir con los requisitos solicitados por la actividad. 
+Este código, consta de una función principal (_main_) como primer punto se importan las librearías necesarias, después se generan y abren los archivos sobre los cuales se van a trabajar (imagen de entrada y salida).
+Se lee la cabecera de la imagen de entrada y se copia a la imagen de salida. Continuando leyendo los datos de la imagen de entrada, se le aplica la escala de grises a la dicha imagen.
+Por ultimo, mediante un for anidado, se recorre toda la imagen en escala de grises, pixel por pixel, para de esta manera sacar el promedio del pixel de acuerdo al tamaño del arreglo que hayamos definido, donde dicho pixel promediado, se pone en el archivo de salida. 
 
 ```c
 #include "omp.h"
