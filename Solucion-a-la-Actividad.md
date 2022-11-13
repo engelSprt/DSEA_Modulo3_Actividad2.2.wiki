@@ -1,8 +1,12 @@
 # Objetivo
 # Desarrollo
 # Resultado
-Se obtuvieron distintas imágenes que presentaban un cierto nivel de desenfoque, tal y como se puede apreciar en la imagen de abajo, hay una diferencia de 19 matrices utilizadas para el desenfoque entre una imagen y la otra. 
+Se obtuvieron distintas imágenes que presentaban un cierto nivel de desenfoque, tal y como se puede apreciar en la imagen de abajo, hay una diferencia de 19 niveles utilizados para el desenfoque entre una imagen y la otra.
+
+ 
 ![1](https://user-images.githubusercontent.com/100893800/201510502-2ebda9ab-53af-4e18-9b9c-84688f77140c.png)
+                                                Imagen sin desenfoque
 ![20](https://user-images.githubusercontent.com/100893800/201510511-8ba0b030-1f97-448e-b6ca-32dea69a0267.png)
+                                                Imagen con desenfoque
 
 # Conclusiones
