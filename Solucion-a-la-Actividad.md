@@ -1,4 +1,6 @@
 # Objetivo
+Considerando dos imágenes en formato "bmp", una mayor a 700 px y otra mayor a 2000 px, aplicarles el efecto de desenfoque. Estas tareas, deben ser paralelizadas y de esta manera comparar el tiempo de ejecución de dichas tarea sin paralelización. Como resultado, se deben generar dos archivos gift con los archivos generados, tomando en cuanta al menos 20 imágenes para cada .
+
 # Desarrollo
 # Resultado
 Se obtuvieron distintas imágenes que presentaban un cierto nivel de desenfoque, tal y como se puede apreciar en la imagen de abajo, hay una diferencia de 19 niveles utilizados para el desenfoque entre una imagen y la otra.
