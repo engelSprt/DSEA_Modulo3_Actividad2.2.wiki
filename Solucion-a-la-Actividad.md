@@ -122,20 +122,19 @@ Tiempo imagen 2 sin threads: 15.27 segundos
 Tiempo imagen 2 con threads: 6.2 segundos
 
 
- 
+###  Imagen 1 sin desenfoque
 ![1](https://user-images.githubusercontent.com/100893800/201510502-2ebda9ab-53af-4e18-9b9c-84688f77140c.png)
-                                                Imagen 1 sin desenfoque
+### Imagen 1 con desenfoque                                                
 ![20](https://user-images.githubusercontent.com/100893800/201510511-8ba0b030-1f97-448e-b6ca-32dea69a0267.png)
-                                                Imagen 1 con desenfoque
+### Primer GIF obtenido                                                
 ![miau](https://user-images.githubusercontent.com/100893800/201512060-384802d7-52aa-4ca9-92bc-bf412b175509.gif)
-                                                     Primer GIF obtenido
+### Imagen 2 sin desenfoque                                                     
 ![1](https://user-images.githubusercontent.com/100887194/201510686-4edb4787-07d5-4087-9512-5f68d7313947.jpg)
-         Imagen 2 sin desenfoque
+### Imagen 2 con desenfoque         
 ![20](https://user-images.githubusercontent.com/100887194/201510690-283986e5-9127-4ee7-a9cd-b408cda774be.jpg)
-         Imagen 2 con desenfoque
+### Segundo GIF obtenido         
 ![perro](https://user-images.githubusercontent.com/100887194/201512113-efea4608-d535-47f3-9c10-06cfe62aa31b.gif)
-         Segundo GIF obtenido
-
+         
 
 # Conclusiones
 Con esta actividad notamos que el uso de la paralelización y el numero de threads usados contribuye en gran medida a lograr hacer más eficiente el procesamiento de la imagen junto con el efecto de desenfoque, esto cuando lo comparamos con los tiempos empleados si no hacemos uso de la paralelización. Esto demuestra que es una herramienta muy poderosa que puede ahorrar mucho tiempo al ejecutar determinadas tareas.
