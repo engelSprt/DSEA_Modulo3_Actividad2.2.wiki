@@ -127,3 +127,4 @@ Se obtuvieron distintas imágenes que presentaban un cierto nivel de desenfoque,
 
 
 # Conclusiones
+Con esta actividad notamos que el uso de la paralelización y el numero de threads usados contribuye en gran medida a lograr hacer más eficiente el procesamiento de la imagen junto con el efecto de desenfoque, esto cuando lo comparamos con los tiempos empleados si no hacemos uso de la paralelización. Esto demuestra que es una herramienta muy poderosa que puede ahorrar mucho tiempo al ejecutar determinadas tareas.
