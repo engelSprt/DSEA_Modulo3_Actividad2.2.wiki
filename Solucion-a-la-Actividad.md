@@ -2,7 +2,7 @@
 Considerando dos imágenes en formato "bmp", una mayor a 700 px y otra mayor a 2000 px, aplicarles el efecto de desenfoque. Estas tareas, deben ser paralelizadas y de esta manera comparar el tiempo de ejecución de dichas tarea sin paralelización. Como resultado, se deben generar dos archivos gift con los archivos generados, tomando en cuanta al menos 20 imágenes para cada .
 
 # Desarrollo
-Para llevar a cabo esta actividad consideramos 2 imágenes, una de tamaños ** px y otra de tamaño ## px. Una vez elegidas las imágenes se procede a realizar el código en c que nos permita cumplir con los requisitos solicitados por la actividad. 
+Para llevar a cabo esta actividad consideramos 2 imágenes, una de tamaños 1280*895 px y otra de tamaño 2800*1410 px. Una vez elegidas las imágenes se procede a realizar el código en c que nos permita cumplir con los requisitos solicitados por la actividad. 
 Este código, consta de una función principal (_main_) como primer punto se importan las librearías necesarias, después se generan y abren los archivos sobre los cuales se van a trabajar (imagen de entrada y salida).
 Se lee la cabecera de la imagen de entrada y se copia a la imagen de salida. Continuando leyendo los datos de la imagen de entrada, se le aplica la escala de grises a la dicha imagen.
 Por ultimo, mediante un for anidado, se recorre toda la imagen en escala de grises, pixel por pixel, para de esta manera sacar el promedio del pixel de acuerdo al tamaño del arreglo que hayamos definido, donde dicho pixel promediado, se pone en el archivo de salida. 
@@ -111,9 +111,16 @@ int main() {
   return 0;
 }
 ```
+NOTA: Para poder generar las 20 imágenes desenfocadas, para las imágenes de entrada, se genero un ciclo for en el código principal, el cual no esta incluido temas de practicidad. 
 
 # Resultado
 Se obtuvieron distintas imágenes que presentaban un cierto nivel de desenfoque, tal y como se puede apreciar en la imagen de abajo, hay una diferencia de 19 niveles utilizados para el desenfoque entre una imagen y la otra.
+Los resultado en cuanto a tiempo de ejecución fueron muy significativos, a continuación se muestra la comparación de dichos tiempos:
+Tiempo imagen 1 sin threads: 13.46 segundos
+Tiempo imagen 1 con threads: 4.68 segundos
+Tiempo imagen 2 sin threads: 15.27 segundos
+Tiempo imagen 2 con threads: 6.2 segundos
+
 
  
 ![1](https://user-images.githubusercontent.com/100893800/201510502-2ebda9ab-53af-4e18-9b9c-84688f77140c.png)
